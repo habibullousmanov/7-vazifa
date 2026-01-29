@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Kutubxona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Kutubxona</h1>
+    <button id="darkToggle">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <!-- STRING FUNKSIYALAR -->
+    <section class="section">
+      <h2>String Funksiyalar</h2>
+      <input id="textInput" placeholder="Matn kiriting" />
+      <button id="processText">Process</button>
+      <p id="result1"></p>
+      <p id="result2"></p>
+      <p id="result3"></p>
+      <p id="result4"></p>
+    </section>
+
+    <!-- OBJECT STRING VALUE -->
+    <section class="section">
+      <h2>Object String Value UpperCase</h2>
+      <button id="processObject">Process Object</button>
+      <p id="objectResult"></p>
+    </section>
+
+    <!-- MODAL -->
+    <section class="section">
+      <h2>Modal Oyna</h2>
+      <button id="openModal">Open Modal</button>
+      <div class="modal" id="modal">
+        <div class="modal-content">
+          <p>Bu modal oynadir</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM VALIDATION -->
+    <section class="section">
+      <h2>Form Validation</h2>
+      <input id="name" placeholder="Name" />
+      <input id="email" placeholder="Email" />
+      <button id="submitForm">Submit</button>
+    </section>
+
+    <!-- BOOKS API -->
+    <section class="section">
+      <h2>Kutubxona Kitoblari</h2>
+      <button id="loadBooks">Load Books</button>
+      <p id="loading" style="display:none;">Loading...</p>
+      <div id="books" class="books-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
